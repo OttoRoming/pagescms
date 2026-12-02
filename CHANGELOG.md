@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Added
+
+- Publish a container image to GitHub Container Registry, with a Compose setup and a Docker self-hosting guide. The container runs the Node.js target, applies migrations on start and keeps SQLite data in a `/data` volume.
+
 ### Fixed
 
 - CI skips pushes that only update development docs or the release workflow. Browser setup retries once after a failed Chromium install.
