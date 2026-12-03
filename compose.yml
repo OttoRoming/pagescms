@@ -1,0 +1,15 @@
+name: pagescms
+
+services:
+  app:
+    image: ${PAGESCMS_IMAGE:-ghcr.io/ottoroming/pagescms:latest}
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - '${APP_PORT:-3000}:3000'
+    volumes:
+      - pagescms-data:/data
+
+volumes:
+  pagescms-data:
